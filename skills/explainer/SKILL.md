@@ -1,0 +1,51 @@
+# Interactive Explainer — Universal Template (On-Demand Skill)
+
+Load this file only when the task is an interactive explainer.
+Source: AGENTS.md router §3. Keep `MEMORY.md` free of this detail.
+
+## The contract
+
+- **One self-contained HTML file.** Everything inline; it must open
+  and run with no server and no network.
+- **`MODEL` separate from renderer.** All facts, numbers, and copy
+  live in one `MODEL` object; the renderer only draws what `MODEL`
+  says. Never hard-code a fact inside a drawing function.
+- **Live SVG visual metaphor.** The best metaphor for the idea,
+  drawn as live SVG, animated with an `rAF` token (single clock).
+
+## The 17 lenses (Why → Next Actions)
+
+Cover all 17, in this order. Skip none; a missing lens is a hole
+in the explanation.
+
+1. **Why** — why does this matter, in one sentence.
+2. **What** — what is it, precisely.
+3. **Who** — who is it for, and who is it not for.
+4. **When** — when it applies, when it does not.
+5. **Where** — where it happens / lives.
+6. **How (overview)** — the 3-step shape of it.
+7. **How it works** — the mechanism, step by step.
+8. **How it fails** — the failure modes, honestly.
+9. **What-if** — what-if failure injection: change one input live
+   and show what breaks.
+10. **Compare** — versus the nearest alternative, side by side.
+11. **Numbers** — the quantities that decide it (with units).
+12. **Example** — one concrete worked example, end to end.
+13. **Analogy** — the one analogy that makes it click.
+14. **History** — where it came from, briefly.
+15. **Future** — where it is going, and what would change it.
+16. **Misconceptions** — the three wrong ideas people hold.
+17. **Next Actions** — exactly what to do next, in order.
+
+## Required features
+
+- Depth toggle (overview / deep) and audience toggle (beginner /
+  expert) — both re-render from the same `MODEL`.
+- What-if failure injection (Lens 9) as a live control, not a
+  static paragraph.
+- Quiz (3–5 questions) with instant feedback.
+- Presenter tools: step-through, highlight, reset.
+- Dark/light theme. Full accessibility: keyboard navigation, ARIA
+  labels, focus visible, reduced-motion respected.
+- Arabic RTL: word-only text splitting (never characters), ligatures
+  intact; verify at `390x844` and `1440x900`.
