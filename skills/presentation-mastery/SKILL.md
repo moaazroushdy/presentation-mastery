@@ -20,7 +20,8 @@ Great presentations are not information dumps. They move a specific audience fro
 3. **Choose the shape** (see Structure). Size it to the time: about 1.5 to 2 minutes per slide for a live talk.
 4. **Draft slide titles as full sentences**, in order. Read only the titles: they should tell the whole story.
 5. **Design the opening** (hook, stakes, promise, roadmap) and **the ending** (recap, ask, memorable line, thanks). Read `references/openers-and-closers.md`.
-6. **For anything complex,** apply the simplification method and metaphor rules. Read `references/explain-complex-simply.md` and `references/metaphors-and-stories.md`.
+6. **For anything complex,** apply the simplification method and metaphor rules. Read `references/explain-complex-simply.md` and `references/metaphors-and-stories.md`. For the hardest concepts, also use the fixed explanation order in `references/explain-order-and-misconceptions.md` (Section 8).
+   For hooks, re-hooks, peak and ending design, and persuasion, read `references/attention-and-retention.md` (Section 9).
 7. **Write speaker notes** for the opening and closing in full, and key bullets for the middle.
 8. **Run the checklist** at the bottom and fix failures before delivering.
 9. Deliver in the format the user asked for: an outline in chat by default, or a deck via the pptx skill, or notes/script.
@@ -74,6 +75,20 @@ Full options and examples: `references/openers-and-closers.md`.
 
 Work in layers: start from the job, follow one journey, use the metaphor before the term, show 3 to 5 boxes per view, label arrows with verbs, then break one thing to show why the design exists. Test: can a non-expert retell it in 30 seconds? Details: `references/explain-complex-simply.md`.
 
+## Section 8: Explaining the hardest things, in the right order
+
+Confront the audience's existing wrong belief first (Muller), create demand before supplying the answer (ask, make them predict, then reveal), use a touchable analogy and say where it breaks (Feynman), give motivation before formula (3Blue1Brown), apply cognitive-load rules (Mayer, Sweller: concrete before abstract, one new element per step, worked example before practice, labels on the diagram, cut tempting detail) and tie big numbers to human scale (Sagan, Kurzgesagt). Fixed template for each key concept:
+
+You think X, then the contradiction, then predict, then a concrete example, then a visual mechanism, then the name and definition last, then where the analogy breaks, then "now you can predict Y".
+
+Details and a worked example: `references/explain-order-and-misconceptions.md`.
+
+## Section 9: Capturing and holding attention
+
+Hide the answer, not the question (Loewenstein; curiosity peaks near 50% confidence). Keep 1 to 2 open loops alive and script a re-hook every 2 to 7 minutes. Make one thing different per section (Von Restorff) and design one peak plus one strong ending (Kahneman). Use Duarte's sparkline (what is versus what could be, ending in the new bliss), one Big Idea, one S.T.A.R. moment, audience as hero. Hang the whole talk on one throughline sentence (Anderson). Test key messages with SUCCESs (Heath). Keep slides simple with one idea each (Reynolds) and make every chart mark earn its place (Tufte). For decision audiences, answer first (Minto). Persuade honestly (Cialdini, Hormozi). Do not rely on the Zeigarnik effect; a 2025 analysis did not support it. Openers (Jobs villain and "one more thing", Dicks 5-second moment, Gallo rule of three and 18 minutes) are detailed in the reference.
+
+Details and checklist: `references/attention-and-retention.md`.
+
 ## Metaphors and stories
 
 One main metaphor per talk, mapped explicitly (metaphor part, real term, real example), with its limits stated, and reused at the end. Stories follow character, want, obstacle, turn, result, link, in 60 to 90 seconds. Details and a metaphor bank: `references/metaphors-and-stories.md`.
@@ -113,6 +128,8 @@ Rehearse out loud at least twice, especially the first two minutes, transitions 
 - [ ] Reading only the titles tells the story
 - [ ] One metaphor, mapped once, limits stated, reused at the end
 - [ ] Complex part shown in layers, with one journey and one failure case
+- [ ] Key concepts follow the fixed order: misconception, contradiction, predict, example, mechanism, name last, analogy limits, new prediction
+- [ ] Throughline sentence written; one peak moment, one designed ending, re-hooks every 2 to 7 minutes
 - [ ] Comparison with alternatives is fair, and limits are named
 - [ ] No invented numbers or claims
 - [ ] The ask is specific, with owner, timing and risk reduction

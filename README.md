@@ -29,9 +29,9 @@ This collection is the bridge: **presentation skills + animation skills**, writt
 
 | Skill | What it does | Reach for it when |
 |---|---|---|
-| [`legendary-presentations`](skills/legendary-presentations/SKILL.md) | Writes the talk: دخلة جامدة cold open, Duarte sparkline, SUCCESs, explain-the-complex ordering, attention capture, Egyptian-Arabic speaker script, 13 QC gates | Any presentation, pitch, or technical talk — **always first** |
+| [`legendary-presentations`](skills/legendary-presentations/SKILL.md) | Writes the talk: دخلة جامدة cold open, Duarte sparkline, SUCCESs, explain-the-complex ordering, attention capture, Egyptian-Arabic speaker script, data storytelling, Arabic/RTL + accessibility + remote, 15 QC gates | Any presentation, pitch, or technical talk — **always first** |
 | [`interactive-presentation`](skills/interactive-presentation/SKILL.md) | Renders it as one self-contained HTML keynote: dual theme, animated token on SVG wires, click-to-inspect modals, chaos controls, presenter studio | Architecture, systems, concepts — instead of static slides |
-| [`presentation-mastery`](skills/presentation-mastery/SKILL.md) | The original playbook: outcome sentence, hook table, promise formula, ten-step simplification, metaphor bank, closing + Q&A protocol | Planning, reviewing, or rehearsing any talk or deck |
+| [`presentation-mastery`](skills/presentation-mastery/SKILL.md) | The original playbook: outcome sentence, hook table, promise formula, ten-step simplification, metaphor bank, explanation order + misconceptions, attention + retention, closing + Q&A protocol | Planning, reviewing, or rehearsing any talk or deck |
 | [`explainer`](skills/explainer/SKILL.md) | One self-contained HTML explainer, 17 lenses from Why to Next Actions | Teaching one concept deeply |
 | [`spatial-web`](skills/spatial-web/SKILL.md) | Luxury WebGL2 / Three.js spatial pages, Arabic RTL done right | Immersive web experiences |
 | [`studio`](skills/studio/SKILL.md) | Stickman Shorts film studio: 20+ library skills (story, cinematography, movement, virality, QA gate) | Animated short-form video |

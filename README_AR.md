@@ -29,7 +29,7 @@
 
 | السكيل | بتعمل إيه | استخدمها إمتى |
 |---|---|---|
-| [`legendary-presentations`](skills/legendary-presentations/SKILL.md) | بتكتب العرض: دخلة جامدة، Sparkline بتاعة Duarte، SUCCESs، ترتيب شرح المعقد، خطف الانتباه، سكريبت متكلم بالعربي المصري، 13 بوابة جودة | أي بريزنتيشن أو بيتش أو شرح تقني — **دايمًا الأول** |
+| [`legendary-presentations`](skills/legendary-presentations/SKILL.md) | بتكتب العرض: دخلة جامدة، Sparkline بتاعة Duarte، SUCCESs، ترتيب شرح المعقد، خطف الانتباه، سكريبت متكلم بالعربي المصري، حكي بالداتا، عربي/RTL وإتاحة وريموت، 15 بوابة جودة | أي بريزنتيشن أو بيتش أو شرح تقني — **دايمًا الأول** |
 | [`interactive-presentation`](skills/interactive-presentation/SKILL.md) | بتنفذه HTML تفاعلي واحد: ثيمين، توكن متحرك على أسلاك SVG، مودالز، أزرار Chaos، طقم مقدم كامل | معماريات وأنظمة ومفاهيم — بدل السلايدز الثابتة |
 | [`presentation-mastery`](skills/presentation-mastery/SKILL.md) | البلاي بوك الأصلي: جملة النتيجة، جدول الهوكات، صيغة الوعد، التبسيط في عشر خطوات، بنك التشبيهات، الختام والأسئلة | تخطيط أو مراجعة أو بروفة أي عرض |
 | [`explainer`](skills/explainer/SKILL.md) | شرح HTML تفاعلي واحد، 17 عدسة من "ليه" لحد الخطوات الجاية | تعليم مفهوم واحد بعمق |
