@@ -1,0 +1,138 @@
+# It's 2 AM. The system is down. Your deck starts with an agenda.
+
+Thousands of receipts keep arriving. The room is watching you.
+Your first slide says "Agenda." You have already lost them.
+
+**This repo exists so that never happens again.**
+
+> **Big Idea:** Presentations fail at the opening, not the content — so every talk here is written like a story, explained like a journey, and rendered like a living system.
+
+You probably think a great presentation is complete information, neatly listed.
+Wrong. Completeness is what puts rooms to sleep.
+Great presentations move one audience to one outcome — and they are *engineered*, not improvised.
+
+---
+
+## What is → What could be
+
+**What is:** title slide, agenda, bullet walls, definitions before pictures.
+The audience nods, retains nothing, decides nothing.
+
+**What could be:** a cold-open hook in 30 seconds. One metaphor carrying the whole talk.
+A failure you can trigger live. A closing line they repeat to their manager tomorrow.
+
+This collection is the bridge: **presentation skills + animation skills**, written for AI agents and the humans who direct them.
+
+---
+
+## Three skills run every talk. The rest make it move.
+
+| Skill | What it does | Reach for it when |
+|---|---|---|
+| [`legendary-presentations`](skills/legendary-presentations/SKILL.md) | Writes the talk: دخلة جامدة cold open, Duarte sparkline, SUCCESs, explain-the-complex ordering, attention capture, Egyptian-Arabic speaker script, 13 QC gates | Any presentation, pitch, or technical talk — **always first** |
+| [`interactive-presentation`](skills/interactive-presentation/SKILL.md) | Renders it as one self-contained HTML keynote: dual theme, animated token on SVG wires, click-to-inspect modals, chaos controls, presenter studio | Architecture, systems, concepts — instead of static slides |
+| [`presentation-mastery`](skills/presentation-mastery/SKILL.md) | The original playbook: outcome sentence, hook table, promise formula, ten-step simplification, metaphor bank, closing + Q&A protocol | Planning, reviewing, or rehearsing any talk or deck |
+| [`explainer`](skills/explainer/SKILL.md) | One self-contained HTML explainer, 17 lenses from Why to Next Actions | Teaching one concept deeply |
+| [`spatial-web`](skills/spatial-web/SKILL.md) | Luxury WebGL2 / Three.js spatial pages, Arabic RTL done right | Immersive web experiences |
+| [`studio`](skills/studio/SKILL.md) | Stickman Shorts film studio: 20+ library skills (story, cinematography, movement, virality, QA gate) | Animated short-form video |
+| [`blender-stickman`](skills/blender-stickman/SKILL.md) | Real 3D stickman in Blender: capsule rig, IK, procedural shaders | 3D character shorts |
+| [`2d-documentory-skill`](skills/2d-documentory-skill/SKILL.md) | 16:9 stick-figure documentary engine: titles → script → voice → beats → render | Documentary explainers |
+| [`viral-thumbnails`](skills/viral-thumbnails/SKILL.md) | Packaging-first thumbnails: hook, safe zones, stamp tests, 7/7 audit | Shorts + long-form covers |
+| [`find-skills`](skills/find-skills/SKILL.md) | The pipeline gate: local skills → skills.sh → verify → adopt or create | **Every request, before any work** |
+
+---
+
+## The S.T.A.R. moment: kill the broker, live
+
+Mid-talk, the presenter clicks **Kill Broker 1**.
+Leader election animates. ISR shrinks 3 → 2. Receipts keep flowing.
+No slide can do that. A living diagram can.
+
+That is the standard here: if it can move, it moves; if it can break, you break it on purpose, in front of the room, and show the recovery.
+
+---
+
+## No ad-hoc work. Ever.
+
+Every request passes the [`find-skills`](skills/find-skills/SKILL.md) gate first:
+
+1. **Local skills first** — this repo, your router, your catalog.
+2. **skills.sh leaderboard** — battle-tested before novel.
+3. **`npx skills find`** — search the open ecosystem.
+4. **Verify quality** — installs, source, stars, and read the content.
+5. **Adopt with approval** — save it, route it, name it.
+6. **Nothing found? Create the skill**, save it, then execute through it.
+
+Name the skill. Execute through it. Verify before "done."
+
+---
+
+## Quick start
+
+```bash
+git clone https://github.com/moaazroushdy/presentation-mastery.git
+```
+
+Point your agent at a skill and give it a job:
+
+```text
+Read skills/legendary-presentations/SKILL.md, then write my Kafka talk:
+audience = engineering managers, outcome = approve the pilot, 30 minutes.
+Then render it with skills/interactive-presentation/SKILL.md.
+```
+
+The agent writes the story first — hook, sparkline, headlines, script —
+passes the QC gates, and only then builds the HTML keynote.
+
+---
+
+## How a talk is built here
+
+1. **Outcome sentence.** "After this, [who] will [decide/do] [what]."
+2. **Cold open.** Scenario, wrong-answer question, or impossible number. Pause two seconds.
+3. **Promise.** "In 30 minutes, you will be able to explain, read, and decide."
+4. **One metaphor, mapped.** Post office → producer, topic, partition, offset. Limits stated.
+5. **One journey, end to end.** Follow one receipt. At each handover: what can fail here?
+6. **Failure-first.** Break it live. Show survival. That is where value becomes obvious.
+7. **Honest alternatives.** Steelman the rival. Concede where it wins.
+8. **Recap, ask, memorable line.** "Publish once. Rescue only the rejected. Lose nothing."
+
+---
+
+## Repository structure
+
+```text
+skills/
+  legendary-presentations/   # writing & story (the merged master skill)
+  interactive-presentation/  # HTML keynote renderer
+  presentation-mastery/      # original playbook + references/
+  explainer/  spatial-web/   # interactive explanation & 3D web
+  studio/                    # stickman film studio + library/skills/
+  blender-stickman/          # Blender 3D character work
+  2d-documentory-skill/      # documentary engine
+  viral-thumbnails/          # packaging & covers
+  find-skills/               # the pipeline gate
+```
+
+Studio ships as `SKILL.md` + `library/skills/` playbooks.
+Renders, backups, and media stay out — skills are text, and text travels.
+
+---
+
+## Add a skill
+
+1. Create `skills/<name>/SKILL.md` — one job, clear triggers, hard rules.
+2. Attribute every borrowed framework to its author.
+3. No secrets, no personal data, no invented numbers. Ever.
+4. Route it: say when it runs and what it hands off to.
+
+---
+
+## The close
+
+You came for slides. Leave with a system:
+**hook them in 30 seconds, carry them on one metaphor, break it live, close on a line they repeat.**
+
+Publish once. Rescue only the rejected. Lose nothing.
+
+[النسخة العربية](README_AR.md) · MIT License
