@@ -159,3 +159,18 @@ Scope: the live-action Arabic sales lane only. Three films measured (V-yHcgYqV_w
 - [story-and-hook] A mined clip must be self-contained: never cut mid-sentence or mid-thought; if the thought needs more room, extend the end, never truncate the sentence. (source: ai-shorts-gen, 2026-12-11)
 - [story-and-hook] Frame 1 carries three triggers at once: a visual pattern interrupt, an in-media-res curiosity gap, and a 3-5 word safe-zone caption at 5th-grade reading level; no preamble, no greeting, no title card. (source: shorts-playbook, 2026-12-11)
 - [story-and-hook] Write 5 hooks against the 21 proven formulas, score them, keep the top 2; a hook confirms the title, opens an unclosable question, proves the payoff exists. (source: competitor-stack, 2026-12-11)
+
+<!-- bounded-hill-climbing:v1 -->
+## Bounded Hill-Climb Contract
+
+Core mechanics: [skills/bounded-hill-climbing/SKILL.md](../../../../bounded-hill-climbing/SKILL.md). Apply them to **story-and-hook** — Write the idea, the hook, the beat sheet and the caption script for a short film, and rewrite a film that a viewer did not understand. Load it before any asset is made, for every film and every episode. It owns the one-l
+- **Candidates:** generate diverse story/script candidates differing by premise, conflict, escalation, reveal order, emotion arc, and ending; screen cheaply before expensive production/judging.
+- **Objective (frozen before scoring):** hook/promise 20, retention architecture 25, emotional payoff 25, clarity 15, share/save trigger 15.
+- **Hard gates:** one promise; payoff earned; no invented facts/quotes; seed fit; ending resolves or loops intentionally.
+- **Evidence:** beat sheet, timed read, retention-risk map, emotion arc, blind pairwise finalists; proposer and judge stay separate where feasible, with blind randomised pairwise finalists for subjective choices.
+- **Budget:** micro = 3 candidates, beam 2, 1 refinement + 1 final round; standard = 5–8 screened to beam 3, max 2 refinement rounds here + max 3 final-whole rounds; deep only by explicit owner order with a written cap.
+- **Refinement:** keep a diverse beam/Pareto set, change one lever at a time (declare coupled surfaces), accept only improvement above evaluator noise with no hard-gate/guardrail regression, and revert losers.
+- **Stop:** target reached, 2 no-keep rounds, marginal gain inside noise/below threshold, evaluator disagreement dominates, or time/cost/render cap reached; one bounded bold jump only if budget remains.
+- **Final whole:** judge the complete timed artifact, not the outline alone; then run the repo final-whole climb before ship/publish.
+- **Ledger:** record candidate, lever, evidence, score, gates, cost, keep/revert/beam decision, and next hypothesis in the repo hill-climb ledger.
+- **Viral Front Gate:** before production, this skill inherits Stage 0 seed/persona, demand, one promise, packaging/opening, retention, share/save, emotion, and score/gate; no script/render before pass or logged owner override.

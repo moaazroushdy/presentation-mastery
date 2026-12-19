@@ -136,3 +136,25 @@ You came for slides. Leave with a system:
 Publish once. Rescue only the rejected. Lose nothing.
 
 [النسخة العربية](README_AR.md) · MIT License
+
+<!-- bounded-hill-climbing:v1 -->
+## Bounded Hill Climbing — every stage + final whole
+
+Core: [skills/bounded-hill-climbing/SKILL.md](skills/bounded-hill-climbing/SKILL.md). This repo uses bounded
+candidate tournaments at every meaningful stage and again on the final whole:
+diverse candidates → frozen objective + hard gates → cheap screening → diverse
+beam/Pareto → one-lever refinement → keep only measured improvement above noise →
+ledger → final-whole climb. Micro budget = 3 candidates/beam 2/1+1 rounds.
+Standard = 5–8 screened to beam 3, max 2 refinement rounds/stage + max 3 final
+rounds. Deep only by explicit owner order. Stop on target, 2 no-keep rounds,
+marginal gain/noise, evaluator disagreement, or cap — never very long loops.
+
+- **Domain:** presentation
+- **Stage map:** audience outcome → cold open → story arc → analogy/example → diagram/visual → speaker script → final comprehension whole
+- **Every existing skill** carries a skill-specific Bounded Hill-Climb Contract.
+- **Ledger:** `docs/hill-climb-ledger.md`.
+
+**Stage 0 Viral Front Gate is mandatory before script/render:** seed viewer/persona,
+demand evidence, one promise, packaging candidates, presentation/process opening,
+hook, retention architecture, share/save/comment triggers, emotion arc, and
+calibrated score/gate. No production before pass or logged owner override.

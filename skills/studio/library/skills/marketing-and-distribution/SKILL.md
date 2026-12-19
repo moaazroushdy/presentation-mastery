@@ -29,3 +29,18 @@ Every rule carries its source: the video id (youtube.com/shorts/<id> or /watch?v
 - [marketing-and-distribution] Titles are 35-50 characters blending a curiosity gap with searchable keywords; Frame 1 is the feed thumbnail; custom 9:16 thumbnails at 2160x3840 win the channel grid, Search and Home shelves (verified: open to all verified creators 2026-11-23). (source: shorts-playbook, 2026-12-11)
 - [marketing-and-distribution] Ship 3-7 ultra-polished Shorts per week; schedule 1-2 hours before audience peak; never delete and re-upload a flop, wait 48-72 hours; on a breakout, ship 3-5 structural spin-offs while the cluster is primed; link a Related long-form video. (source: shorts-playbook, 2026-12-11)
 - [marketing-and-distribution] Read the Studio audience-retention export after publishing: hook leak under 25% in the first 30s is healthy; one cliff is one moment, fix the script not the edit; a flat slide is pacing, fix by cutting. (source: competitor-stack, 2026-12-11)
+
+<!-- bounded-hill-climbing:v1 -->
+## Bounded Hill-Climb Contract
+
+Core mechanics: [skills/bounded-hill-climbing/SKILL.md](../../../../bounded-hill-climbing/SKILL.md). Apply them to **marketing-and-distribution** — Title, thumbnail frame, description, hashtags, channel handle and posting packaging for a short. Load it after the film is cut and before anything is uploaded. Every rule here comes from a measured teardown of a video ab
+- **Candidates:** generate diverse offer/message candidates differing by audience pain, angle, proof, price framing, guarantee/risk reversal, and CTA; screen cheaply before expensive production/judging.
+- **Objective (frozen before scoring):** qualified response 30, value clarity 25, trust/proof 20, margin/unit economics 15, shareability 10.
+- **Hard gates:** truthful claims; product/price accuracy; no unsupported cure/proof claims; economics survive CAC/margin math.
+- **Evidence:** offer sheet, unit-economics check, creative contact sheet, bounded lead/spend test where authorised; proposer and judge stay separate where feasible, with blind randomised pairwise finalists for subjective choices.
+- **Budget:** micro = 3 candidates, beam 2, 1 refinement + 1 final round; standard = 5–8 screened to beam 3, max 2 refinement rounds here + max 3 final-whole rounds; deep only by explicit owner order with a written cap.
+- **Refinement:** keep a diverse beam/Pareto set, change one lever at a time (declare coupled surfaces), accept only improvement above evaluator noise with no hard-gate/guardrail regression, and revert losers.
+- **Stop:** target reached, 2 no-keep rounds, marginal gain inside noise/below threshold, evaluator disagreement dominates, or time/cost/render cap reached; one bounded bold jump only if budget remains.
+- **Final whole:** judge creative + landing + follow-up + economics as one funnel; then run the repo final-whole climb before ship/publish.
+- **Ledger:** record candidate, lever, evidence, score, gates, cost, keep/revert/beam decision, and next hypothesis in the repo hill-climb ledger.
+- **Viral Front Gate:** before production, this skill inherits Stage 0 seed/persona, demand, one promise, packaging/opening, retention, share/save, emotion, and score/gate; no script/render before pass or logged owner override.
